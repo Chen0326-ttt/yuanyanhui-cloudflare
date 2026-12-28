@@ -1,0 +1,13 @@
+{
+  "name": "yuanyanhui-cms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "源研汇官网内容管理系统：首页组件、二三级页面、草稿预览与发布",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

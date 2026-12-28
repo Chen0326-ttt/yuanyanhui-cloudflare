@@ -1,16 +1,24 @@
 {
   "version": 1,
-  "include": ["/*"],
-  "exclude": [
-    "/assets/*",
-    "/admin.css",
-    "/admin.js",
-    "/cms-client.js",
-    "/*.ico",
-    "/*.png",
-    "/*.jpg",
-    "/*.jpeg",
-    "/*.webp",
-    "/*.svg"
-  ]
+  "include": [
+    "/api/*",
+    "/admin",
+    "/admin/*",
+    "/products",
+    "/products/*",
+    "/solutions",
+    "/solutions/*",
+    "/services",
+    "/services/*",
+    "/learning",
+    "/learning/*",
+    "/about",
+    "/about/*",
+    "/careers",
+    "/careers/*",
+    "/news",
+    "/news/*",
+    "/contact"
+  ],
+  "exclude": []
 }

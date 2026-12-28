@@ -1,16 +1,1 @@
-/admin /admin.html 200
-/products /site.html 200
-/products/* /site.html 200
-/solutions /site.html 200
-/solutions/* /site.html 200
-/services /site.html 200
-/services/* /site.html 200
-/learning /site.html 200
-/learning/* /site.html 200
-/about /site.html 200
-/about/* /site.html 200
-/careers /site.html 200
-/careers/* /site.html 200
-/news /site.html 200
-/news/* /site.html 200
-/contact /site.html 200
+# Route handling is implemented in functions/_middleware.js to preserve the browser URL.

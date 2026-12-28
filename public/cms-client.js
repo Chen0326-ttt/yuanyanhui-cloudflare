@@ -8,7 +8,7 @@
   const preview = params.get('preview') === '1';
   const normalizedPath = () => {
     let path = location.pathname.replace(/\/+$/, '') || '/';
-    if (path === '/site.html' || path === '/index.html') path = '/';
+    if (path === '/site' || path === '/site.html' || path === '/index.html') path = '/';
     return path;
   };
 

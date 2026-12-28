@@ -89,3 +89,4 @@ node server.mjs
 - 免费云端部署可使用 `render.yaml` 的 Free + GitHub `cms-data` 数据分支模式，无需购买磁盘；详见 `DEPLOY.md`。
 - 如忘记密码，可在停止服务后删除 `data/credentials.json`，下次启动会用环境变量 `ADMIN_USERNAME`、`ADMIN_PASSWORD`（未设置则用初始账号密码）重新生成。
 - 本原型中的联系表单不会真实发送邮件，正式上线时应接入官方收件渠道或后端表单服务。
+Deployment trigger
